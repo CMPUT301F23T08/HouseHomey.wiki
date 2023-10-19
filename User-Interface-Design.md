@@ -1,1 +1,2 @@
-![HouseHomey UI+Reqs](https://github.com/CMPUT301F23T08/HouseHomey/assets/90405643/7af8d7f2-37f5-429e-97e8-9a6fb6605742)
+![HouseHomey UI (with reqs)](https://github.com/CMPUT301F23T08/HouseHomey/assets/90405643/51856e81-042b-436c-a9cf-df313d1d526a)
+

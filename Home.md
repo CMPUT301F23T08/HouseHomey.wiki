@@ -6,3 +6,5 @@
 ### [User Interface Mockups](https://github.com/CMPUT301F23T08/HouseHomey/wiki/User-Interface-Design)
 
 ### [Storyboard Sequences](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Storyboard-Sequences)
+
+## Project Part 3 -- Half-Way Checkpoint

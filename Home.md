@@ -12,7 +12,7 @@
 - Address TA feedback here
 ### Sprint Planning and Reviews
 Sprint 1: Nov. 1-5
-- **Sprint Planning:** get the following user stories into "DONE" (See HouseHomey Kanban Board)
+- **Sprint Planning:** get the following user stories into "DONE" (See HouseHomey Kanban Board):
   - [[US 01.01.01] Create Add New Item Page](https://github.com/CMPUT301F23T08/HouseHomey/issues/6)  (owencooke)
   - [[US 01.02.01] Create View Item Page](https://github.com/CMPUT301F23T08/HouseHomey/issues/10) (MatthewNeufeld)
   - [[US 02.01.01] Create List of Items on Home Page](https://github.com/CMPUT301F23T08/HouseHomey/issues/7) (ldbonkowski)
@@ -20,7 +20,7 @@ Sprint 1: Nov. 1-5
   - [[US 02.03.01] Select and delete selected items](https://github.com/CMPUT301F23T08/HouseHomey/issues/22) (Sami-Jagirdar)
   - [[US 02.06.01] Create Description Keyword Filter](https://github.com/CMPUT301F23T08/HouseHomey/issues/25) (antonio2uofa)
 - **Sprint Review:** The following user stories were considered "DONE" by the end of the 
-sprint
+sprint:
   - [[US 01.01.01] Create Add New Item Page](https://github.com/CMPUT301F23T08/HouseHomey/issues/6)  (owencooke)
   - [[US 01.02.01] Create View Item Page](https://github.com/CMPUT301F23T08/HouseHomey/issues/10) (MatthewNeufeld)
   - [[US 02.01.01] Create List of Items on Home Page](https://github.com/CMPUT301F23T08/HouseHomey/issues/7) (ldbonkowski)
@@ -31,7 +31,7 @@ sprint
   - [[US 02.06.01] Create Description Keyword Filter](https://github.com/CMPUT301F23T08/HouseHomey/issues/25) (antonio2uofa)
 ***
 Sprint 2: Nov. 6-10
-- **Sprint Planning:** get the following user stories into "DONE" and develop test cases for all first-half features.
+- **Sprint Planning:** get the following user stories into "DONE" and develop test cases for all first-half features:
 
   - [[US 02.03.01] Select and delete selected items](https://github.com/CMPUT301F23T08/HouseHomey/issues/22) (Sami-Jagirdar)
   - [[US 02.06.01] Create Description Keyword Filter](https://github.com/CMPUT301F23T08/HouseHomey/issues/25) (antonio2uofa)

@@ -8,6 +8,7 @@
 ### [Storyboard Sequences](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Storyboard-Sequences)
 
 ## Project Part 3 -- Half-Way Checkpoint
+### [UML Class Diagram](https://github.com/CMPUT301F23T08/HouseHomey/wiki/UML-Class-Diagram)
 ### Addressing Feedback
 - The home and user profile pages are currently the same; this is intentional and will stay like this temporarily until we work on the user page in the final half.
 - Received positive feedback on UI from our TA.

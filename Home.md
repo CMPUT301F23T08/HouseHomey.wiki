@@ -40,7 +40,7 @@ Sprint 2: Nov. 6-10
   - [[US 01.04.01] Implement Item Deletion](https://github.com/CMPUT301F23T08/HouseHomey/issues/16) (ldbondkowski)
   - [[US 02.05.01] Filter Item List by Dates](https://github.com/CMPUT301F23T08/HouseHomey/issues/28) (MatthewNeufeld)
   - [[US 02.07.01] Filter Item List by Make](https://github.com/CMPUT301F23T08/HouseHomey/issues/27) (jdrco)
-  - [[US 02.02.01] Display total estimated value of items](https://github.com/CMPUT301F23T08/HouseHomey/issues/21) (antonio2uofa)
+  - [[US 02.02.01] Display total estimated value of items](https://github.com/CMPUT301F23T08/HouseHomey/issues/21)(antonio2uofa)
   - [[US 02.04.01] Sort list of items](https://github.com/CMPUT301F23T08/HouseHomey/issues/23) (Sami-Jagirdar)
  
   

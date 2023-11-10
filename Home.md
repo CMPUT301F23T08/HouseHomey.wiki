@@ -44,7 +44,7 @@ Sprint 2: Nov. 6-10
   - [[US 02.02.01] Display total estimated value of items](https://github.com/CMPUT301F23T08/HouseHomey/issues/21) (antonio2uofa)
   - [[US 02.04.01] Sort list of items](https://github.com/CMPUT301F23T08/HouseHomey/issues/23) (Sami-Jagirdar)
 
-- **Sprint Review:** The following user stories were considered "CLOSED" by the end of the 
+- **Sprint Review:** The following Sprint 2 user stories were considered "CLOSED" by the end of the 
 sprint:
 
   - [[US 02.03.01] Select and delete selected items](https://github.com/CMPUT301F23T08/HouseHomey/issues/22) (Sami-Jagirdar)

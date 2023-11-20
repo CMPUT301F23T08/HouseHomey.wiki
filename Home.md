@@ -13,3 +13,4 @@
 - The home and user profile pages are currently the same; this is intentional and will stay like this temporarily until we work on the user page in the final half.
 - Received positive feedback on UI from our TA.
 ### Sprint Planning and Reviews
+### [Sprint 1: Nov. 1-5](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-1:-Nov.-1%E2%80%905)

@@ -15,3 +15,4 @@
 ### Sprint Planning and Reviews
 ### [Sprint 1: Nov. 1-5](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-1:-Nov.-1%E2%80%905)
 ### [Sprint 2: Nov. 6-10](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-2:-Nov.-6%E2%80%9010)
+## Project Part 4 -- Final Checkpoint

@@ -1,4 +1,4 @@
-- **Sprint Planning:** get the following user stories into DONE. Note: These tickets will be moved to CLOSED after Sprint 4 once they undergo testing:
+- **Sprint Planning:** get the following user stories into DONE. Note: These tickets will be moved to CLOSED after sprint 4 once they undergo testing:
 
   - [[US 03.01.01] Create tags to categorize items](https://github.com/CMPUT301F23T08/HouseHomey/issues/8) (MatthewNeufeld)
   - [[US 03.05.01] Create tags filter](https://github.com/CMPUT301F23T08/HouseHomey/issues/18) (jdrco)

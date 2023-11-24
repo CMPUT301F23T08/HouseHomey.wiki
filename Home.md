@@ -7,6 +7,8 @@
 
 ### [Storyboard Sequences](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Storyboard-Sequences)
 
+### [Product Backlog](https://github.com/CMPUT301F23T08/HouseHomey/issues)
+
 ## Project Part 3 -- Half-Way Checkpoint
 ### [UML Class Diagram](https://github.com/CMPUT301F23T08/HouseHomey/wiki/UML-Class-Diagram)
 ### Addressing Feedback

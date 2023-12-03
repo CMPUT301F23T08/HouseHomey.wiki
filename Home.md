@@ -38,3 +38,4 @@ In today's fast-paced world, keeping track of your household possessions is esse
 ### Sprint Planning and Reviews
 ### [Sprint 3: Nov. 12-19](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-3:-Nov.-12%E2%80%9019)
 ### [Sprint 4: Nov. 21-28](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-4:-Nov.-21%E2%80%9028)
+### [Sprint 5: Nov. 29 - Dec. 4](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-5:-Nov.-29-%E2%80%90-Dec.-4)

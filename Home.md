@@ -37,6 +37,7 @@ In today's fast-paced world, keeping track of your household possessions is esse
 ### Addressing Feedback
 - Too much space between the items on the item list; we have reduced this space.
 - Had issues with items appearing selected when we scrolling; this has been fixed.
+- More positive feedback on our UI; we appreciate it!
 ### Sprint Planning and Reviews
 ### [Sprint 3: Nov. 12-19](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-3:-Nov.-12%E2%80%9019)
 ### [Sprint 4: Nov. 21-28](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-4:-Nov.-21%E2%80%9028)

@@ -43,3 +43,4 @@ In today's fast-paced world, keeping track of your household possessions is esse
 ### [Sprint 5: Nov. 29 - Dec. 4](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-5:-Nov.-29-%E2%80%90-Dec.-4)
 ### [User Interface Mockups](https://github.com/CMPUT301F23T08/HouseHomey/wiki/User-Interface-Mockups)
 ### [Storyboard Sequences](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Storyboard-Sequences)
+### [UML Class Diagram](https://github.com/CMPUT301F23T08/HouseHomey/wiki/UML-Class-Diagram)

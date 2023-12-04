@@ -36,7 +36,7 @@ In today's fast-paced world, keeping track of your household possessions is esse
 ## Project Part 4 -- Final Checkpoint
 ### Addressing Feedback
 - Too much space between the items on the item list; we have reduced this space.
-- We ultimately decided against comment filtering.
+- Introduce comment filter; we ultimately decided against this.
 - More positive feedback on our UI; we appreciate it!
 ### Sprint Planning and Reviews
 ### [Sprint 3: Nov. 12-19](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-3:-Nov.-12%E2%80%9019)

@@ -26,13 +26,13 @@ In today's fast-paced world, keeping track of your household possessions is esse
 ### [Kanban Board](https://github.com/orgs/CMPUT301F23T08/projects/1)
 
 ## Project Part 3 -- Half-Way Checkpoint
-### [UML Class Diagram](https://github.com/CMPUT301F23T08/HouseHomey/wiki/UML-Class-Diagram)
 ### Addressing Feedback
 - The home and user profile pages are currently the same; this is intentional and will stay like this temporarily until we work on the user page in the final half.
 - Received positive feedback on UI from our TA.
 ### Sprint Planning and Reviews
 ### [Sprint 1: Nov. 1-5](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-1:-Nov.-1%E2%80%905)
 ### [Sprint 2: Nov. 6-10](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Sprint-2:-Nov.-6%E2%80%9010)
+### [UML Class Diagram](https://github.com/CMPUT301F23T08/HouseHomey/wiki/UML-Class-Diagram)
 ## Project Part 4 -- Final Checkpoint
 ### Addressing Feedback
 - Too much space between the items on the item list; we have reduced this space.

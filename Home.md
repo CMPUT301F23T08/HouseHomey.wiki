@@ -21,7 +21,7 @@ In today's fast-paced world, keeping track of your household possessions is esse
 
 ### [Storyboard Sequences](https://github.com/CMPUT301F23T08/HouseHomey/wiki/Storyboard-Sequences)
 
-### [Product Backlog](https://github.com/CMPUT301F23T08/HouseHomey/issues)
+### [Product Backlog](https://github.com/CMPUT301F23T08/HouseHomey/issues?q=is%3Aissue+is%3Aclosed)
 
 ### [Kanban Board](https://github.com/orgs/CMPUT301F23T08/projects/1)
 
